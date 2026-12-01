@@ -25,9 +25,9 @@
 	"license": "Apache-2.0",
 	"devDependencies": {
 		"@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-		"netlify-cli": "^27.4.1",
-		"prettier": "^3.9.6",
-		"prettier-plugin-svelte": "^4.1.1",
+		"netlify-cli": "^27.20.1",
+		"prettier": "^3.10.1",
+		"prettier-plugin-svelte": "^4.2.0",
 		"prettier-plugin-tailwindcss": "^0.8.1"
 	},
 	"dependencies": {
